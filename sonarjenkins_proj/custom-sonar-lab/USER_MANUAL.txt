@@ -1,0 +1,21 @@
+USER MANUAL - Custom Sonar Scan Lab
+
+STEP 1:
+Extract project
+
+STEP 2:
+Push ke Git (opsional)
+
+STEP 3:
+Setup Jenkins Pipeline
+
+STEP 4:
+Tambahkan credential:
+ID: sonar-token
+
+STEP 5:
+Run pipeline
+
+EXPECTED RESULT:
+SonarQube menampilkan issue:
+"Hardcoded password detected"

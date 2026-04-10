@@ -1,0 +1,10 @@
+@Library('shared-lib') _
+
+pipelineTemplate(
+    appName: "Bank App Demo",
+    buildCommand: "echo build",
+    testCommand: "echo test",
+    sonarCommand: "echo sonar",
+    deploy: true,
+    deployCommand: "echo deploy"
+)

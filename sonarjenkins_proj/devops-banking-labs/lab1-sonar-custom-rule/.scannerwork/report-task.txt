@@ -1,0 +1,6 @@
+projectKey=lab1-sonar-doc
+serverUrl=http://192.168.21.173:9000
+serverVersion=10.6.0.92116
+dashboardUrl=http://192.168.21.173:9000/dashboard?id=lab1-sonar-doc
+ceTaskId=fe39e753-3370-4059-96e0-3840ac3df045
+ceTaskUrl=http://192.168.21.173:9000/api/ce/task?id=fe39e753-3370-4059-96e0-3840ac3df045

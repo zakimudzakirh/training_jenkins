@@ -1,0 +1,22 @@
+pipeline {
+    agent any
+
+    stages {
+        stage('SonarQube Analysis') {
+            steps {
+                withSonarQubeEnv('SonarQube') {
+                    sh """
+                    docker run --rm \
+                    --network bindnamed_jenkins_network \
+                    -v \$WORKSPACE:/usr/src \
+                    sonarsource/sonar-scanner-cli \
+                    -Dsonar.projectKey=demo-devops \
+                    -Dsonar.sources=/usr/src \
+                    -Dsonar.host.url=http://sonarqube:9000 \
+                    -Dsonar.token=\$SONAR_AUTH_TOKEN
+                    """
+                }
+            }
+        }
+    }
+}

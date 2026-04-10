@@ -1,0 +1,21 @@
+CUSTOM SONAR REGEX LAB
+
+STEP 1:
+chmod +x scripts/custom-scan.sh
+./scripts/custom-scan.sh
+
+STEP 2:
+Check output:
+custom-issues.json
+
+STEP 3:
+Run via Jenkins
+
+RESULT:
+Different variable names still detected as:
+- hardcoded-password
+- secret-key
+- todo-comment
+
+INSIGHT:
+Pattern-based detection is used in real security systems

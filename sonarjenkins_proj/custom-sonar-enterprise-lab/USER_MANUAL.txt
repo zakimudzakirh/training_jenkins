@@ -1,0 +1,23 @@
+CUSTOM SONAR ENTERPRISE LAB
+
+STEP 1:
+chmod +x scripts/custom-scan.sh
+./scripts/custom-scan.sh
+
+STEP 2:
+Check output:
+custom-issues.json
+
+STEP 3:
+Run sonar scanner via Jenkins
+
+RESULT:
+Issues will appear in SonarQube
+
+RULES:
+- HARDCODE_PASSWORD
+- SECRET_KEY
+- TODO
+
+INSIGHT:
+Custom rules are defined in script, not Sonar
